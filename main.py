@@ -1,3 +1,4 @@
+
 print("=== CALCULADORA ===")
 
 while True:
@@ -33,9 +34,8 @@ while True:
     else:
         print("Operação inválida.")
 
-    resposta = input("Deseja fazer outra operação? (s/n) ")
+    resposta = input("Deseja fazer outra operação? (s/n): ")
 
-    if resposta != "s":
+    if resposta == "n":
+        print("Calculadora encerrada.")
         break
-
-print("Calculadora encerrada.")
