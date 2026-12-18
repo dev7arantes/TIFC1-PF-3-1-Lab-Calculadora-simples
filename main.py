@@ -1,10 +1,10 @@
 print("=== CALCULADORA ===")
 
 while True:
-    print("1 - Adicao")
-    print("2 - Subtracao")
-    print("3 - Multiplicacao")
-    print("4 - Divisao")
+    print("1 - Adição")
+    print("2 - Subtração")
+    print("3 - Multiplicação")
+    print("4 - Divisão")
 
     operacao = input("Qual operacao deseja realizar? ")
 
